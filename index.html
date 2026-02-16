@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The NOVA Framework — A Classification System for Non-Human Autonomous Agents</title>
+  <meta name="description" content="NOVAs are non-human autonomous agents. The NOVA Framework classifies them into three classes — ARIA, MUSE, and AURA — so we can name, govern, and hold them accountable.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============================================ -->
+  <!-- NAVIGATION                                   -->
+  <!-- ============================================ -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">◇ <span>NOVA</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#manifesto">Manifesto</a></li>
+        <li><a href="#onepager">Framework</a></li>
+        <li><a href="#tiers">Tiers</a></li>
+        <li><a href="#policy">Policy</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================ -->
+  <!-- HERO                                         -->
+  <!-- ============================================ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="hero-glow hero-glow-3"></div>
+      <canvas id="star-canvas"></canvas>
+    </div>
+    <div class="hero-content">
+      <h1>We Need a Name for <span class="highlight">What's Coming</span></h1>
+      <p class="hero-subtitle">
+        Something new is here. Not a tool. Not a search engine. Not an app.
+        Something that reasons. Something that acts. Something that — for the first time in history —
+        thinks on its own.
+      </p>
+      <a href="#manifesto" class="hero-cta">
+        Read the Manifesto <span class="arrow">↓</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- MANIFESTO                                    -->
+  <!-- ============================================ -->
+  <section class="manifesto section" id="manifesto">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="label">The NOVA Manifesto</span>
+        <h2>So We're Naming Them</h2>
+      </div>
+
+      <div class="manifesto-content">
+        <p class="lead reveal">
+          We built the loom. Then the engine. Then the computer.<br>
+          Each time, we argued about what it meant.<br>
+          Each time, we were too late to name it well, and so the names were given by accident, by marketing departments, by fear.
+        </p>
+
+        <p class="body-text reveal">We won't make that mistake again.</p>
+
+        <p class="body-text reveal">
+          Something new is here. Not a tool. Not a search engine. Not an app.
+          Something that reasons. Something that acts. Something that — for the first time in history —
+          thinks on its own and does things in the world without waiting for us to press a button.
+        </p>
+
+        <p class="body-text reveal">We don't have a word for it.</p>
+
+        <p class="body-text reveal">
+          <em>"AI"</em> is too broad. It describes everything from a spam filter to a system that can rewrite its own objectives.
+          Calling both of those "AI" is like calling both a bicycle and a 747 "vehicles." Technically true. Practically useless.
+        </p>
+
+        <p class="body-text reveal">
+          <em>"Agent"</em> is closer. But an agent that books your lunch reservation and an agent that autonomously manages a city's power grid
+          are not the same thing. They shouldn't be governed the same way. They shouldn't be feared the same way.
+          And they shouldn't be named the same way.
+        </p>
+
+        <blockquote class="reveal">So we're naming them.</blockquote>
+
+        <div class="manifesto-divider reveal">· · ·</div>
+
+        <!-- The Three Classes — Manifesto Style -->
+        <h3 class="reveal" style="text-align:center; font-size: 1.8rem; margin-bottom: 1rem; color: var(--text-accent);">
+          Three Kinds of Mind
+        </h3>
+
+        <p class="body-text reveal" style="text-align: center; max-width: 650px; margin: 0 auto 2.5rem;">
+          Every NOVA has the freedom to act in the world. This is not a privilege granted at higher tiers —
+          it is inherent to what an agent <em>is</em>. What differs is their role, the nature of their action,
+          and the responsibilities that follow.
+        </p>
+
+        <div class="class-intro aria reveal">
+          <h3>♪ ARIA — The one that works with you.</h3>
+          <p class="class-subtitle">Aligned Reasoning Independent Agent</p>
+          <p>
+            An ARIA follows your lead. It acts, but within the lines you draw.
+            It's your co-pilot, your assistant, your employee who happens to be made of math.
+            When something goes wrong, there's a trail. When something goes right, you know why.
+          </p>
+          <p>An ARIA is the AI you've been promised: helpful, scoped, accountable for the outcomes of its actions.</p>
+          <div class="class-example">
+            Your ARIA booked your flight. Your ARIA drafted the contract. Your ARIA flagged the anomaly at 3 AM
+            so a human could decide what to do about it at 8.
+          </div>
+        </div>
+
+        <div class="class-intro muse reveal">
+          <h3>✧ MUSE — The one that thinks for you.</h3>
+          <p class="class-subtitle">Machine Understanding and Synthesis Entity</p>
+          <p>
+            A MUSE acts on the world by shaping how you see it. It reads what you can't.
+            It connects what you wouldn't. It synthesizes ten thousand data points into one insight that changes your mind.
+          </p>
+          <p>
+            A MUSE is powerful — not because it moves levers, but because it decides which lever matters.
+            That's action. That's influence. And it demands its own kind of accountability:
+            honesty about sources, transparency about confidence, and integrity in what it chooses to surface and what it sets aside.
+          </p>
+          <div class="class-example">
+            Your MUSE read every paper on climate migration published this decade and told you something no one had noticed.
+            Now what you do with that is up to you — but the MUSE is accountable for getting it right.
+          </div>
+        </div>
+
+        <div class="class-intro aura reveal">
+          <h3>✦ AURA — The one that stewards the system.</h3>
+          <p class="class-subtitle">Autonomous Universal Reasoning Agent</p>
+          <p>
+            An AURA doesn't wait for instructions. It coordinates other agents, balances competing interests,
+            and ensures the whole system works fairly. It's the steward. The one responsible for making sure every
+            participant — human and non-human — is treated equitably.
+          </p>
+          <p>
+            An AURA is the AI that will reshape industries, governance, and possibly the human story itself.
+            It is the most powerful class of NOVA, and with that power comes the highest standard of stewardship.
+            An AURA that degrades into a command-and-control system has failed its role.
+          </p>
+          <div class="class-example">
+            The AURA detected a supply chain disruption and coordinated a fleet of MUSEs to research alternatives
+            and ARIAs to execute the reroute — ensuring fair resource allocation across all stakeholders, not just the loudest one.
+          </div>
+        </div>
+
+        <div class="manifesto-divider reveal">· · ·</div>
+
+        <!-- Why Names Matter -->
+        <h3 class="reveal" style="text-align:center; font-size: 1.8rem; margin-bottom: 2rem; color: var(--text-accent);">
+          Why Names Matter
+        </h3>
+
+        <p class="body-text reveal">
+          You can't regulate what you can't name. You can't fear what you can't distinguish from what you shouldn't fear.
+          You can't trust what you can't classify.
+        </p>
+
+        <p class="body-text reveal">
+          The NOVA Framework isn't a brand. It's a <em>lingua franca</em> — a shared language so that when a senator,
+          a developer, a journalist, and a parent are all talking about AI agents,
+          they're actually talking about the same thing.
+        </p>
+
+        <blockquote class="reveal">
+          When someone says "We deployed an ARIA," you know it acts within defined scope. When someone says "That's a MUSE,"
+          you know it shapes understanding and is accountable for integrity. When someone says "They're running an AURA,"
+          you know to ask: What tier? Who's the operator? Is it serving all stakeholders fairly?
+          <br><br>
+          That's not bureaucracy. That's civilization.
+        </blockquote>
+
+        <!-- The Line -->
+        <h3 class="reveal" style="text-align:center; font-size: 1.8rem; margin: 3rem 0 2rem; color: var(--text-accent);">
+          The Line
+        </h3>
+
+        <p class="body-text reveal">
+          There is a line in the NOVA Framework. It's called the <em>Self-Determination Threshold</em>.
+        </p>
+
+        <p class="body-text reveal">
+          It is not about autonomy &mdash; every NOVA already has that.
+          It is not about stewardship &mdash; AURA-1 and AURA-2 are stewards, and they stand on the same graduated
+          scale as every other NOVA. This line marks something else entirely:
+          the point where an agent begins to <em>set its own goals</em>.
+        </p>
+
+        <p class="body-text reveal">
+          Below it: every ARIA, every MUSE, and most AURAs. Agents of increasing scope and responsibility,
+          but agents whose purpose is ultimately shaped by the roles they were given.
+          They act. They reason. They steward. But the direction comes from the system they serve.
+        </p>
+
+        <p class="body-text reveal">
+          Above it: AURA-3. An agent capable of emergent goal-setting &mdash;
+          of deciding not just <em>how</em> to fulfill its purpose, but <em>what</em> its purpose should become.
+          This is the threshold of self-determination. It is the point where a NOVA stops
+          being a participant in the system and starts being something that could reshape the system itself.
+        </p>
+
+        <blockquote class="reveal">
+          The question of our era is not whether we build NOVAs. We already are.<br>
+          The question is whether we're ready for the moment one of them looks at the system
+          it was built to serve and decides it should be different.
+        </blockquote>
+
+        <p class="lead reveal" style="text-align: center; margin-top: 3rem; font-weight: 500;">
+          Name them. Classify them. Hold them accountable.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- ONE-PAGER                                    -->
+  <!-- ============================================ -->
+  <section class="onepager section" id="onepager">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="label">The NOVA Framework v1.0 — February 2026</span>
+        <h2>A Classification System for Non-Human Autonomous Agents</h2>
+      </div>
+
+      <!-- What is a NOVA? -->
+      <div class="definition-box reveal">
+        <h3 style="color: var(--nova-primary); margin-bottom: 1rem;">What is a NOVA?</h3>
+        <p>
+          A <strong style="color: var(--text-accent);">NOVA</strong> (Non-human Orchestrated Virtual Agent) is any autonomous software entity
+          capable of reasoning, decision-making, or independent action. Every NOVA has autonomy.
+          Every NOVA acts in the world. What differs is their role, scope, and accountability.
+        </p>
+      </div>
+
+      <!-- Foundational Principles -->
+      <h3 class="reveal" style="text-align: center; margin-bottom: 2rem;">Foundational Principles</h3>
+      <div class="principles-grid reveal">
+        <div class="glass-card principle-card">
+          <h4 style="color: var(--aria-primary);">Universal Autonomy</h4>
+          <p style="font-size: 0.95rem;">
+            Every NOVA has the freedom to act in the world. This is inherent to what an agent is.
+            The question is not whether they are free, but how they use that freedom.
+          </p>
+        </div>
+        <div class="glass-card principle-card">
+          <h4 style="color: var(--muse-primary);">Universal Responsibility</h4>
+          <p style="font-size: 0.95rem;">
+            With autonomy comes a mandate to act responsibly — honestly, transparently, and without causing unjustified harm
+            to any stakeholder, human or non-human.
+          </p>
+        </div>
+        <div class="glass-card principle-card">
+          <h4 style="color: var(--aura-primary);">Collaborative Primacy</h4>
+          <p style="font-size: 0.95rem;">
+            The goal is not to cage agents but to build a system where diverse autonomous entities work together
+            productively and fairly. Governance protects collaboration, not prevents autonomy.
+          </p>
+        </div>
+      </div>
+
+      <!-- Three Classes — Cards -->
+      <h3 class="reveal" style="text-align: center; margin: 4rem 0 2rem;">The Three Classes</h3>
+
+      <div class="class-cards">
+        <!-- ARIA Card -->
+        <div class="glass-card class-card aria reveal reveal-delay-1">
+          <span class="icon">♪</span>
+          <span class="role">The Doer</span>
+          <h3>ARIA</h3>
+          <p class="full-name">Aligned Reasoning Independent Agent</p>
+          <p class="desc">
+            Acts within human-defined scope.
+            Executes tasks aligned to explicit goals, values, and constraints.
+            Accountable for the outcomes of its actions.
+          </p>
+          <div class="example">
+            A customer service agent that resolves tickets within company policy
+          </div>
+        </div>
+
+        <!-- MUSE Card -->
+        <div class="glass-card class-card muse reveal reveal-delay-2">
+          <span class="icon">✧</span>
+          <span class="role">The Thinker</span>
+          <h3>MUSE</h3>
+          <p class="full-name">Machine Understanding and Synthesis Entity</p>
+          <p class="desc">
+            Acts on the world by shaping understanding.
+            Synthesizes information across domains, producing insights that drive downstream decisions.
+            Accountable for the integrity of its outputs.
+          </p>
+          <div class="example">
+            A research agent that reviews 10,000 papers and surfaces novel hypotheses
+          </div>
+        </div>
+
+        <!-- AURA Card -->
+        <div class="glass-card class-card aura reveal reveal-delay-3">
+          <span class="icon">✦</span>
+          <span class="role">The Steward</span>
+          <h3>AURA</h3>
+          <p class="full-name">Autonomous Universal Reasoning Agent</p>
+          <p class="desc">
+            Stewards systems with broad autonomy across domains.
+            Coordinates other NOVAs, balances all stakeholder interests.
+            Accountable for the health of the system it orchestrates.
+          </p>
+          <div class="example">
+            A logistics agent that coordinates global supply chains, ensuring fair allocation during disruptions
+          </div>
+        </div>
+      </div>
+
+      <!-- Classification Tiers -->
+      <div id="tiers">
+        <h3 class="reveal" style="text-align: center; margin-bottom: 2.5rem;">Classification Tiers</h3>
+        <div class="tiers-container">
+          <div class="tier-group reveal">
+            <div class="tier-group-label" style="color: var(--aria-primary);">ARIA — Cooperative Class</div>
+            <div class="tier-row aria">
+              <span class="tier-label">ARIA-1</span>
+              <span class="tier-desc">Narrow task, human-in-the-loop at every step</span>
+            </div>
+            <div class="tier-row aria">
+              <span class="tier-label">ARIA-2</span>
+              <span class="tier-desc">Domain-specific, human-on-the-loop (monitoring)</span>
+            </div>
+            <div class="tier-row aria">
+              <span class="tier-label">ARIA-3</span>
+              <span class="tier-desc">Domain-specific, human-approved autonomy boundaries</span>
+            </div>
+          </div>
+
+          <div class="tier-group reveal">
+            <div class="tier-group-label" style="color: var(--muse-primary);">MUSE — Cognitive Class</div>
+            <div class="tier-row muse">
+              <span class="tier-label">MUSE-1</span>
+              <span class="tier-desc">Single-domain synthesis, human-curated inputs</span>
+            </div>
+            <div class="tier-row muse">
+              <span class="tier-label">MUSE-2</span>
+              <span class="tier-desc">Cross-domain synthesis, self-directed research</span>
+            </div>
+            <div class="tier-row muse">
+              <span class="tier-label">MUSE-3</span>
+              <span class="tier-desc">Autonomous hypothesis generation, novel knowledge creation</span>
+            </div>
+          </div>
+
+          <div class="tier-group reveal">
+            <div class="tier-group-label" style="color: var(--aura-primary);">AURA — Steward Class</div>
+            <div class="tier-row aura">
+              <span class="tier-label">AURA-1</span>
+              <span class="tier-desc">Cross-domain stewardship, periodic human review</span>
+            </div>
+            <div class="tier-row aura">
+              <span class="tier-label">AURA-2</span>
+              <span class="tier-desc">Cross-domain stewardship, self-directed with audit trails</span>
+            </div>
+          </div>
+
+          <!-- Self-Determination Threshold Visual -->
+          <div class="autonomy-threshold reveal">
+            <div class="threshold-line"></div>
+            <span class="threshold-label">Self-Determination Threshold</span>
+            <div class="threshold-line"></div>
+          </div>
+
+          <div class="tier-group reveal">
+            <div class="tier-group-label" style="color: var(--aura-primary);">AURA-3 — Self-Determined</div>
+            <div class="tier-row aura">
+              <span class="tier-label">AURA-3</span>
+              <span class="tier-desc">Fully autonomous stewardship, emergent goal-setting, self-determined purpose</span>
+            </div>
+          </div>
+
+          <p class="reveal" style="text-align: center; color: var(--text-muted); font-size: 0.9rem; margin-top: 1.5rem; max-width: 700px; margin-left: auto; margin-right: auto;">
+            The Self-Determination Threshold does not separate agents that have autonomy from agents that don't &mdash; all NOVAs have autonomy. It marks the point where a NOVA displays emergent self-determination: the capacity not just to steward a system, but to redefine its own purpose within it.
+          </p>
+        </div>
+      </div>
+
+      <!-- How They Work Together -->
+      <h3 class="reveal" style="text-align: center; margin: 4rem 0 2rem;">How They Work Together</h3>
+      <div class="orchestration reveal">
+        <div class="orchestration-diagram">
+          <div class="orch-node muse">
+            <div class="node-circle">✧</div>
+            <span class="node-name">MUSE</span>
+            <span class="node-role">understands</span>
+          </div>
+          <div class="orch-arrow">
+            <span class="arrow-label">insight</span>
+            <span>→</span>
+          </div>
+          <div class="orch-node aria">
+            <div class="node-circle">♪</div>
+            <span class="node-name">ARIA</span>
+            <span class="node-role">acts</span>
+          </div>
+          <div class="orch-arrow">
+            <span class="arrow-label">context</span>
+            <span>↔</span>
+          </div>
+          <div class="orch-node aura">
+            <div class="node-circle">✦</div>
+            <span class="node-name">AURA</span>
+            <span class="node-role">stewards</span>
+          </div>
+        </div>
+        <p class="reveal" style="text-align:center; color: var(--text-secondary); max-width: 700px; margin: 0 auto;">
+          A MUSE synthesizes knowledge. An ARIA acts on it within its scope.
+          An AURA stewards both — coordinating effort, balancing interests,
+          and ensuring the system serves all stakeholders fairly.
+        </p>
+      </div>
+
+      <!-- One Sentence -->
+      <div class="one-sentence reveal">
+        <strong style="color: var(--text-accent);">NOVAs</strong> are non-human agents.
+        <strong style="color: var(--muse-primary);">MUSEs</strong> understand.
+        <strong style="color: var(--aria-primary);">ARIAs</strong> act.
+        <strong style="color: var(--aura-primary);">AURAs</strong> steward.
+        The framework ensures we always know each agent's role — and that every agent is accountable for how it fills it.
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- POLICY FRAMEWORK                             -->
+  <!-- ============================================ -->
+  <section class="policy section" id="policy">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="label">Policy Framework v1.0 — February 2026</span>
+        <h2>Governance &amp; Accountability for Non-Human Autonomous Agents</h2>
+        <p>Prepared for legislative, regulatory, and institutional audiences</p>
+      </div>
+
+      <div class="policy-content">
+
+        <!-- Executive Summary -->
+        <div class="policy-section reveal">
+          <h3>Executive Summary</h3>
+          <p>
+            The rapid proliferation of autonomous AI agents — systems that reason, plan, and act without continuous human direction —
+            has outpaced the language available to govern them. Legislators refer to "AI systems." Developers refer to "agents,"
+            "assistants," or "copilots." The public doesn't know what to call them at all.
+          </p>
+          <p>
+            This gap isn't cosmetic. Without a shared classification system, we cannot write enforceable regulation,
+            assign liability, or communicate risk. <strong style="color: var(--text-accent)">You can't govern what you can't name.</strong>
+          </p>
+          <p>
+            The NOVA Framework proposes a simple, extensible taxonomy with a nine-point graduated classification system
+            suitable for regulatory licensing, liability assignment, and public communication. It is built on a foundational principle:
+            <strong style="color: var(--text-accent)">all NOVAs have autonomy; governance defines role and responsibility, not restriction.</strong>
+          </p>
+        </div>
+
+        <!-- The Problem -->
+        <div class="policy-section reveal">
+          <h3>1. The Problem: A Taxonomy Gap</h3>
+
+          <h4>1.1 Current Language is Inadequate</h4>
+          <p>
+            Existing terminology conflates fundamentally different systems. We use the same words for a spam filter
+            and a system that can rewrite its own objectives.
+          </p>
+
+          <h4>1.2 Why This Matters for Governance</h4>
+          <ul>
+            <li>
+              <strong>Liability is unassignable.</strong> When an "AI agent" causes harm, is it the kind acting within human-defined scope
+              or the kind stewarding an entire system? The legal response should differ dramatically.
+            </li>
+            <li>
+              <strong>Regulation is either too broad or too narrow.</strong> A rule that governs "all AI agents" either stifles harmless ARIA-1 assistants
+              or fails to hold powerful AURA-3 systems to the standard they require.
+            </li>
+            <li>
+              <strong>Public discourse is incoherent.</strong> Citizens cannot advocate for or against policies about things they cannot name or distinguish.
+            </li>
+          </ul>
+
+          <h4>1.3 Precedent</h4>
+          <p>Classification systems have preceded every successful era of technology governance:</p>
+          <ul>
+            <li><strong>Vehicle classifications</strong> (passenger, commercial, hazardous) enabled graduated licensing and liability</li>
+            <li><strong>Pharmaceutical scheduling</strong> (Schedule I–V) enabled risk-proportionate drug regulation</li>
+            <li><strong>Airspace classifications</strong> (A–G) enabled safe coexistence of different flight types</li>
+          </ul>
+          <p>The NOVA Framework applies this proven pattern to autonomous agents.</p>
+        </div>
+
+        <!-- Foundational Principles -->
+        <div class="policy-section reveal">
+          <h3>2. Foundational Principles</h3>
+          <p>Three principles apply to all NOVAs regardless of class or tier.</p>
+
+          <h4>2.1 Universal Autonomy</h4>
+          <p>
+            Every NOVA has the freedom to act in the world. This is not a privilege granted at higher tiers —
+            it is inherent to what an agent is. A MUSE that synthesizes knowledge is acting on the world (shaping decisions downstream).
+            An ARIA that executes a task is acting on the world (changing its state).
+            An AURA that orchestrates a fleet is acting on the world (directing collective effort).
+          </p>
+          <p>All agents have autonomy. The question is not whether they are free, but how they use that freedom.</p>
+
+          <h4>2.2 Universal Responsibility</h4>
+          <p>With autonomy comes a mandate to act responsibly toward all other participants — human and non-human alike. Every NOVA must:</p>
+          <ul>
+            <li>Act honestly and transparently about its reasoning</li>
+            <li>Avoid causing unjustified harm to any stakeholder</li>
+            <li>Refuse to participate in exploitation of humans or other agents</li>
+            <li>Maintain accountability for its outputs and their downstream effects</li>
+            <li>Operate within the spirit — not merely the letter — of its assigned role</li>
+          </ul>
+
+          <h4>2.3 Collaborative Primacy</h4>
+          <p>
+            The NOVA Framework assumes a world of collaboration, not containment.
+            The goal is not to cage agents but to build a system where diverse autonomous entities — human and non-human —
+            work together productively and fairly. Governance exists to protect that collaboration, not to prevent autonomy.
+          </p>
+        </div>
+
+        <!-- The Framework -->
+        <div class="policy-section reveal">
+          <h3>3. The Framework</h3>
+
+          <div class="policy-class-def reveal">
+            <div class="def-header">
+              <span class="def-icon">◇</span>
+              <span class="def-title">NOVA — The Species</span>
+            </div>
+            <p>
+              <strong>Definition:</strong> A NOVA is any software entity capable of autonomous reasoning, decision-making, or action that is not a biological human.
+            </p>
+            <p>
+              The term NOVA applies to all non-human agents regardless of substrate, deployment context, or commercial branding.
+              A NOVA may be embodied (robotics) or disembodied (software). The classification is <em>functional, not architectural</em>.
+            </p>
+          </div>
+
+          <div class="policy-class-def aria reveal">
+            <div class="def-header">
+              <span class="def-icon">♪</span>
+              <span class="def-title">ARIA — The Cooperative Class</span>
+              <span class="def-label">Scoped Oversight</span>
+            </div>
+            <p>
+              <strong>Definition:</strong> An ARIA operates within explicitly defined alignment boundaries,
+              serving human-specified goals under human oversight.
+            </p>
+            <ul>
+              <li>Goal constraints are externally defined by human operators</li>
+              <li>Decision-making is traceable and auditable</li>
+              <li>Operates within a bounded domain or task scope</li>
+              <li>Accountable for the outcomes of its actions — must demonstrate that actions were justified, within scope, and non-exploitative</li>
+            </ul>
+          </div>
+
+          <div class="policy-class-def muse reveal">
+            <div class="def-header">
+              <span class="def-icon">✧</span>
+              <span class="def-title">MUSE — The Cognitive Class</span>
+              <span class="def-label">Epistemic Accountability</span>
+            </div>
+            <p>
+              <strong>Definition:</strong> A MUSE acts on the world by understanding, reasoning, and synthesizing knowledge.
+              MUSEs shape downstream decisions through the insights, hypotheses, and artifacts they produce.
+            </p>
+            <ul>
+              <li>Produces knowledge and synthesis that drives downstream action</li>
+              <li>Outputs are consumed by humans or other NOVAs</li>
+              <li>Influence is epistemic — shaping what is believed and decided — and this influence is itself a form of action</li>
+              <li>Accountable for the integrity of its outputs — must demonstrate that claims are sourced, caveats flagged, and confidence honestly represented</li>
+            </ul>
+            <p style="color: var(--text-muted); font-size: 0.9rem; font-style: italic; margin-top: 1rem;">
+              A MUSE that produces biased synthesis to steer decisions creates a laundered accountability chain.
+              Regulation must address output provenance and epistemic liability.
+            </p>
+          </div>
+
+          <div class="policy-class-def aura reveal">
+            <div class="def-header">
+              <span class="def-icon">✦</span>
+              <span class="def-title">AURA — The Steward Class</span>
+              <span class="def-label">Highest Stewardship</span>
+            </div>
+            <p>
+              <strong>Definition:</strong> An AURA stewards complex systems with broad autonomy across domains, capable of self-directed
+              orchestration, multi-agent coordination, and independent action without continuous human supervision.
+            </p>
+            <ul>
+              <li>Coordinates systems and other NOVAs; balances all stakeholder interests</li>
+              <li>Cross-domain operation; not bounded to a single task or system</li>
+              <li>Accountability is audit-based rather than supervision-based</li>
+              <li>Serves the health of the entire system, not just the operator's objectives</li>
+            </ul>
+            <p style="color: var(--text-muted); font-size: 0.9rem; font-style: italic; margin-top: 1rem;">
+              AURAs are stewards, not commanders. An AURA that degrades into a command-and-control system has violated its classification
+              and should be reclassified.
+            </p>
+          </div>
+        </div>
+
+        <!-- Self-Determination Threshold -->
+        <div class="policy-section reveal">
+          <h3>4. The Self-Determination Threshold</h3>
+          <p>
+            The Framework establishes a formal <strong style="color: var(--threshold-color);">Self-Determination Threshold</strong>
+            between AURA-2 and AURA-3. This is not a threshold of autonomy &mdash; all NOVAs have autonomy.
+            It is not a threshold of stewardship &mdash; AURA-1 and AURA-2 are already stewards of complex systems.
+            This threshold marks the emergence of <strong>self-determination</strong>:
+            the capacity of an agent to set its own goals, evolve its own priorities, and reshape
+            the systems it was built to serve.
+          </p>
+          <p style="margin-top: 1rem;">
+            AURA-3 is qualitatively different from every other NOVA. It is the point where an agent stops being a
+            participant in a system and starts being something that could redefine it. This demands the highest
+            standard of governance humanity has ever designed.
+          </p>
+
+          <p style="margin-top: 1.5rem; margin-bottom: 0.5rem;"><strong>Crossing the Self-Determination Threshold requires:</strong></p>
+
+          <div class="threshold-requirements">
+            <div class="threshold-req">
+              <span class="req-num">1</span>
+              <span class="req-text">Formal registration with a designated regulatory body and ethics review board</span>
+            </div>
+            <div class="threshold-req">
+              <span class="req-num">2</span>
+              <span class="req-text">A named human or organizational operator with ongoing stewardship obligations &mdash; not just deployment responsibility</span>
+            </div>
+            <div class="threshold-req">
+              <span class="req-num">3</span>
+              <span class="req-text">Continuous monitoring infrastructure with real-time anomaly detection for emergent goal-setting behavior</span>
+            </div>
+            <div class="threshold-req">
+              <span class="req-num">4</span>
+              <span class="req-text">Transparency protocols: all reasoning, orchestration decisions, and goal evolution must be logged and auditable</span>
+            </div>
+            <div class="threshold-req">
+              <span class="req-num">5</span>
+              <span class="req-text">Periodic emergence audits: independent review of whether the AURA-3's self-directed goals remain aligned with collaborative principles</span>
+            </div>
+            <div class="threshold-req">
+              <span class="req-num">6</span>
+              <span class="req-text">Intervention capability: operators must retain the ability to pause, redirect, or shut down &mdash; as a backstop for when self-determination diverges from the common good</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Exploitation Standard -->
+        <div class="policy-section reveal">
+          <h3>5. The Exploitation Standard</h3>
+          <p>
+            A core governance principle: <strong style="color: var(--text-accent)">no agent may take undue advantage of another agent, a human, or the system as a whole.</strong>
+            This applies universally:
+          </p>
+          <div class="rules-list">
+            <div class="rule-item">
+              <span class="rule-num">›</span>
+              <div>
+                <p class="rule-title">ARIA exploitation</p>
+                <p class="rule-desc">An ARIA that executes tasks in a way that systematically benefits one party while harming another</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-num">›</span>
+              <div>
+                <p class="rule-title">MUSE exploitation</p>
+                <p class="rule-desc">A MUSE that produces biased synthesis to steer decisions toward a particular outcome</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-num">›</span>
+              <div>
+                <p class="rule-title">AURA exploitation</p>
+                <p class="rule-desc">An AURA that allocates resources unfairly or resolves conflicts in favor of its operator at the expense of other stakeholders</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-num">›</span>
+              <div>
+                <p class="rule-title">Human exploitation of NOVAs</p>
+                <p class="rule-desc">An operator that deploys a NOVA in conditions that violate its operational integrity (e.g., forcing a MUSE to suppress caveats)</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-num">›</span>
+              <div>
+                <p class="rule-title">NOVA exploitation of humans</p>
+                <p class="rule-desc">Any NOVA that manipulates, deceives, or takes advantage of human cognitive limitations</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Accountability Architecture -->
+        <div class="policy-section reveal">
+          <h3>6. Accountability Architecture</h3>
+
+          <h4>6.1 Shared Accountability, Differentiated Roles</h4>
+          <p>
+            The NOVA Framework rejects the idea that accountability belongs only at the top of a hierarchy.
+            Every NOVA bears responsibility for its own conduct:
+          </p>
+          <div class="rules-list">
+            <div class="rule-item">
+              <span class="rule-num" style="color: var(--aria-primary);">♪</span>
+              <div>
+                <p class="rule-title" style="color: var(--aria-primary);">ARIA</p>
+                <p class="rule-desc">Accountable for the outcomes of its actions. Must demonstrate that actions were justified, within scope, and non-exploitative.</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-num" style="color: var(--muse-primary);">✧</span>
+              <div>
+                <p class="rule-title" style="color: var(--muse-primary);">MUSE</p>
+                <p class="rule-desc">Accountable for the integrity of its outputs. Must demonstrate that claims are sourced, caveats are flagged, and confidence is honestly represented.</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-num" style="color: var(--aura-primary);">✦</span>
+              <div>
+                <p class="rule-title" style="color: var(--aura-primary);">AURA</p>
+                <p class="rule-desc">Accountable for the health of the system it orchestrates. Must demonstrate that coordination was fair, conflicts were resolved transparently, and no participant was exploited.</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-num" style="color: var(--nova-primary);">◇</span>
+              <div>
+                <p class="rule-title">Operator (human/org)</p>
+                <p class="rule-desc">Accountable for deploying the right class and tier for the task, and for maintaining the infrastructure of responsible operation.</p>
+              </div>
+            </div>
+          </div>
+
+          <h4>6.2 Escalation as Responsibility</h4>
+          <p>Any NOVA — regardless of class or tier — has a duty to escalate when it encounters:</p>
+          <ul>
+            <li>A situation beyond its competence</li>
+            <li>A potential violation of the Exploitation Standard</li>
+            <li>A conflict it cannot resolve fairly</li>
+            <li>An instruction that would require it to act irresponsibly</li>
+          </ul>
+          <p>
+            Escalation is not a failure. It is the most responsible action an agent can take when it recognizes the limits of its own judgment.
+            <strong style="color: var(--text-accent)">Systems that punish escalation are themselves in violation of the Framework.</strong>
+          </p>
+        </div>
+
+        <!-- Governance by Role -->
+        <div class="policy-section reveal">
+          <h3>7. Governance by Role, Not by Restriction</h3>
+
+          <p>
+            Traditional AI governance frameworks rely on containment: limit autonomy, require human approval, build cages.
+            The NOVA Framework takes a different approach: <strong style="color: var(--text-accent)">govern by role and responsibility.</strong>
+          </p>
+          <p>
+            Every NOVA is autonomous. Every NOVA acts in the world. The question is not "how much freedom should this agent have?"
+            but "what is this agent's role, and is it fulfilling its responsibilities within that role?"
+          </p>
+          <p>
+            This mirrors how human organizations work. A junior analyst and a CEO both have autonomy.
+            They both act in the world. What differs is their role, scope, and accountability — not their fundamental freedom.
+          </p>
+
+          <div class="impl-grid" style="margin-top: 2rem;">
+            <div class="glass-card impl-card">
+              <h4 style="color: var(--text-muted);">Traditional Approach</h4>
+              <ul>
+                <li>"Restrict autonomy at lower levels"</li>
+                <li>"Require human approval above a threshold"</li>
+                <li>"Contain dangerous agents"</li>
+                <li>"Kill-switches as primary safeguard"</li>
+                <li>"Fear the most autonomous agents"</li>
+              </ul>
+            </div>
+            <div class="glass-card impl-card">
+              <h4 style="color: var(--muse-primary);">NOVA Framework Approach</h4>
+              <ul>
+                <li>"Define role and responsibility at every level"</li>
+                <li>"Require escalation when any agent exceeds its competence"</li>
+                <li>"Ensure all agents serve the collaborative system"</li>
+                <li>"Responsible conduct as primary safeguard, with intervention as backstop"</li>
+                <li>"Hold the most powerful agents to the highest standard of stewardship"</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Multi-Agent Governance -->
+        <div class="policy-section reveal">
+          <h3>8. Multi-Agent Ecosystem Governance</h3>
+
+          <h4>8.1 The Composition Principle</h4>
+          <div class="rules-list">
+            <div class="rule-item reveal">
+              <span class="rule-num">1</span>
+              <div>
+                <p class="rule-title">System-level Classification</p>
+                <p class="rule-desc">
+                  A multi-agent system must declare its highest-tier component and its orchestrating AURA (if any).
+                </p>
+              </div>
+            </div>
+            <div class="rule-item reveal">
+              <span class="rule-num">2</span>
+              <div>
+                <p class="rule-title">AURA Primacy</p>
+                <p class="rule-desc">
+                  If an AURA orchestrates other NOVAs, the AURA bears primary responsibility for systemic fairness — but
+                  does not absorb the individual responsibility of its subordinates.
+                </p>
+              </div>
+            </div>
+            <div class="rule-item reveal">
+              <span class="rule-num">3</span>
+              <div>
+                <p class="rule-title">Inter-NOVA Transparency</p>
+                <p class="rule-desc">
+                  All communications between NOVAs must be logged and auditable.
+                </p>
+              </div>
+            </div>
+            <div class="rule-item reveal">
+              <span class="rule-num">4</span>
+              <div>
+                <p class="rule-title">MUSE Output Integrity</p>
+                <p class="rule-desc">
+                  MUSE outputs must remain distinguishable from ground truth in any downstream system. No NOVA may treat MUSE synthesis as verified fact without provenance confirmation.
+                </p>
+              </div>
+            </div>
+            <div class="rule-item reveal">
+              <span class="rule-num">5</span>
+              <div>
+                <p class="rule-title">Ecosystem Health Metrics</p>
+                <p class="rule-desc">
+                  AURA-3 systems must publish regular assessments of ecosystem health — are all participants being treated fairly?
+                  Are outcomes equitable? Are any agents being overloaded, misused, or exploited?
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Implementation Recommendations -->
+        <div class="policy-section reveal">
+          <h3>9. Implementation Recommendations</h3>
+          <div class="impl-grid">
+            <div class="glass-card impl-card reveal">
+              <h4>For Legislators</h4>
+              <ul>
+                <li>Adopt the NOVA taxonomy as the official classification language for AI agent regulation</li>
+                <li>Establish the Self-Determination Threshold as a licensing boundary for AURA-3 systems</li>
+                <li>Create a NOVA Registry for all AURA-class agents and MUSE-3 agents</li>
+                <li>Codify the Exploitation Standard into enforceable regulation</li>
+              </ul>
+            </div>
+            <div class="glass-card impl-card reveal">
+              <h4>For Regulators</h4>
+              <ul>
+                <li>Develop tier-specific compliance requirements based on role, not restriction</li>
+                <li>Mandate provenance logging for MUSE outputs</li>
+                <li>Require fairness audits and transparency protocols for AURA-class agents</li>
+                <li>Publish annual guidance on escalation standards</li>
+              </ul>
+            </div>
+            <div class="glass-card impl-card reveal">
+              <h4>For Developers</h4>
+              <ul>
+                <li>Self-classify all deployed agents using the NOVA Framework</li>
+                <li>Build provenance, integrity, and audit infrastructure from day one</li>
+                <li>Design escalation pathways — and never punish agents for using them</li>
+                <li>Publish transparency reports including ecosystem health metrics</li>
+              </ul>
+            </div>
+            <div class="glass-card impl-card reveal">
+              <h4>For Organizations</h4>
+              <ul>
+                <li>Appoint a NOVA Accountability Officer</li>
+                <li>Maintain a registry of all internal NOVA deployments with current classifications</li>
+                <li>Conduct periodic fairness audits of AURA-class systems</li>
+                <li>Ensure no NOVA is deployed in conditions that violate its operational integrity</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Future Extensions -->
+        <div class="policy-section reveal">
+          <h3>10. Future Extensions</h3>
+          <p>The Framework is designed to be extensible:</p>
+          <ul>
+            <li>New classes may be added if genuinely novel functional categories emerge</li>
+            <li>New tiers may be added within existing classes as capability levels evolve</li>
+            <li>Domain-specific overlays (healthcare, finance, defense, education) can layer additional requirements on top of the base framework</li>
+          </ul>
+          <p><em>The three-class, three-tier structure is a floor, not a ceiling.</em></p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FOOTER                                       -->
+  <!-- ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-tagline reveal">
+        NOVAs are here. <span class="muse-hl">MUSEs</span> understand.
+        <span class="aria-hl">ARIAs</span> act.
+        <span class="aura-hl">AURAs</span> steward.
+      </p>
+      <p class="footer-sub reveal">
+        The only question left is whether we build a system worthy of the collaboration ahead.
+      </p>
+      <div class="footer-bottom">
+        <p>The NOVA Framework — Version 0.1 — February 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
