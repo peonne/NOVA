@@ -97,7 +97,7 @@ The question of our era is not whether we build NOVAs. We already are. The quest
 
 ### A Classification System for Non-Human Autonomous Agents
 
-*Version 0.1 — February 2026*
+*Version 1.0 — February 2026*
 
 ## What is a NOVA?
 
@@ -184,7 +184,7 @@ A MUSE synthesizes knowledge. An ARIA acts on it within its scope. An AURA stewa
 
 ### A Policy Framework for the Classification, Governance, and Accountability of Non-Human Autonomous Agents
 
-*Version 0.1 — February 2026*
+*Version 1.0 — February 2026*
 *Prepared for legislative, regulatory, and institutional audiences*
 
 ## Executive Summary
